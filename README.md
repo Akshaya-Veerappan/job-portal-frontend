@@ -19,8 +19,8 @@ This is the frontend of a Job Portal application where users can register, login
 
 ## 🔗 Live Demo
 
-Frontend: https://your-frontend.onrender.com  
-Backend: https://jobportal-backend-uvgw.onrender.com  
+Frontend: https://job-portal-frontend-9et4.onrender.com/
+Backend: https://jobportal-backend-uvgw.onrender.com/docs  
 
 ## 📂 Pages
 
