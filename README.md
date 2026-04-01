@@ -1,25 +1,26 @@
-# 💼 Job Portal Frontend
+# 💼 Job Portal Web Application (Frontend)
 
-Frontend for Job Portal Web Application.
+This is the frontend of a Job Portal application where users can register, login, view jobs, and apply for them.
 
 ## 🚀 Features
 
-- User Login & Registration
+- User Registration & Login
 - View Available Jobs
 - Apply for Jobs
 - View My Applications
-- Clean UI with HTML, CSS, JavaScript
+- Simple and clean UI
 
 ## 🛠 Tech Stack
 
 - HTML
 - CSS
 - JavaScript
-- Backend API (FastAPI)
+- FastAPI (Backend)
 
-## 🔗 Backend API
+## 🔗 Live Demo
 
-https://jobportal-backend-uvgw.onrender.com
+Frontend: https://your-frontend.onrender.com  
+Backend: https://jobportal-backend-uvgw.onrender.com  
 
 ## 📂 Pages
 
@@ -30,10 +31,6 @@ https://jobportal-backend-uvgw.onrender.com
 - jobs.html
 - my_applications.html
 
-## 🌐 Live Demo (Coming Soon 🚀)
-
----
-
 ## 👨‍💻 Author
 
-Akshaya V 
+Akshaya
